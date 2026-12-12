@@ -1,0 +1,22 @@
+# Version control and downloads
+git
+curl
+wget
+unzip
+
+# Build tools
+build-essential
+
+# Terminal utilities
+tree
+bat
+fzf
+ripgrep
+fd-find
+
+# Shell and multiplexer
+zsh
+tmux
+
+# Dotfiles management
+stow

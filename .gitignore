@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/.npmrc.local
+**/credentials*
+**/secrets*
+
+# Generated Zsh files
+**/.zcompdump*
+**/*.zwc
+**/ohmyzsh
+
+# Generated Neovim files
+**/doc/tags
+
+# Generated/cache files
+**/.DS_Store
+**/Thumbs.db
+*.log
+
+# Downloaded dependencies
+**/tmux/plugins/*
