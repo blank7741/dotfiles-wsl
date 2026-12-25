@@ -656,6 +656,7 @@ require('lazy').setup({
         'stylua', -- Used to format Lua code
         'tailwindcss',
         'ts_ls',
+        'emmet-language-server',
       })
       require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
